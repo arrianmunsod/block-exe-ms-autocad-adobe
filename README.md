@@ -1,4 +1,4 @@
-# Block Microsoft Office, Adobe, and Autodesk Applications from Connecting to the Internet Using Windows Firewall
+# Block Microsoft Office, Adobe, Autodesk services using Windows Firewall
 
 A PowerShell script that automatically searches selected Microsoft Office, Adobe, and Autodesk installation folders for `.exe` files and creates individual Windows Firewall outbound blocking rules for each executable it finds.
 
